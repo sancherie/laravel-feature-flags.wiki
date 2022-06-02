@@ -1,19 +1,23 @@
 # Introduction
-The first way to enable a feature is to enable it globally. Enabling a feature globally means that the feature will be enabled in your whole application without condition neither authentication.
-To enable a feature globally, run the following command:
+The first way to enable a feature is to enable it globally. Enabling a feature globally means that the feature will be enabled in your whole application without condition neither authentication. There are two ways for enabling a global feature:
 
+- Using an artisan command:
 ```bash
 php artisan feature:enable "my-new-feature"
 ```
 
-You can also enable it programmatically or using Tinker with the Facade:
+- Using the facade:
 ```php
-Sancherie\Features\Facades\Feature::enable('my-new-feature');
+use Sancherie\Features\Facades\Feature;
+
+Feature::enable('my-new-feature');
 ```
 
-Check that the feature has been enabled with the following code:
+Then, you can check that the feature has been enabled with the following code:
 ```php
-Sancherie\Features\Facades\Feature::enabled('my-new-feature'); // true
-Sancherie\Features\Facades\Feature::isEnabled('my-new-feature'); // true
-Sancherie\Features\Facades\Feature::isGloballyEnabled('my-new-feature'); // true
+use Sancherie\Features\Facades\Feature;
+
+if (Feature::enable('my-new-feature')) {
+    // do something
+}
 ```
