@@ -6,7 +6,7 @@ The first way to enable a feature is to enable it globally. Enabling a feature g
 ## Enabling a global feature
 There are two ways for enabling a global feature.
 
-- Using an artisan command:
+- Using an Artisan command:
 ```bash
 php artisan feature:enable --feature my-new-feature
 ```
