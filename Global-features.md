@@ -10,7 +10,7 @@ php artisan feature:enable "my-new-feature"
 ```php
 use Sancherie\Features\Facades\Feature;
 
-Feature::enable('my-new-feature');
+Feature::enabled('my-new-feature');
 ```
 
 Then, you can check that the feature has been enabled with the following code:
