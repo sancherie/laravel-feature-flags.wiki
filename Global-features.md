@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 The first way to enable a feature is to enable it globally. Enabling a feature globally means that the feature will be enabled in your whole application without condition neither authentication.
 
 > A global feature activation is persisted into database through the `features` table.
