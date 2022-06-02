@@ -6,7 +6,7 @@ There are two ways for enabling a global feature:
 
 - using an artisan command:
 ```bash
-php artisan feature:enable my-new-feature
+php artisan feature:enable --feature my-new-feature
 ```
 
 - using the facade:
@@ -29,7 +29,7 @@ If you want to disable a global feature, you can do it:
 
 - using an artisan command:
 ```bash
-php artisan disable my-new-feature
+php artisan disable --feature my-new-feature
 ```
 
 - using the facade:
