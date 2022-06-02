@@ -30,7 +30,7 @@ if (Feature::enabled('my-new-feature')) {
 ## Disabling a global feature
 If you want to disable a global feature, there are also two ways.
 
-- Using an artisan command:
+- Using an Artisan command:
 ```bash
 php artisan disable --feature my-new-feature
 ```
