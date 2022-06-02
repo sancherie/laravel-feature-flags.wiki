@@ -60,7 +60,7 @@ if (Feature::enabled('my-new-feature', $user)) {
 
 > The `$user` parameter is mandatory here to check that the feature is directly assigned.
 
-## Deassign afeature
+## Deassign a feature
 You are free to deassign a specific feature in several ways.
 
 - Using an Artisan command
